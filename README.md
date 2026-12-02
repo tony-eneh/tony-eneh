@@ -1,68 +1,41 @@
-# Hi there, I'm Tony Eneh 👋
+### Tony Eneh
 
-## 🚀 Full-Stack Developer | Blockchain Enthusiast | Creative Problem Solver
+Senior full-stack engineer · 10+ years · 15+ products shipped · PhD researcher at Kumoh National Institute of Technology, South Korea
 
-I'm a passionate developer with a keen interest in building innovative solutions across web, mobile, and blockchain technologies. With 90+ repositories showcasing my journey, I love exploring new technologies and creating practical applications that solve real-world problems.
+I build production web and mobile software for fintech, insurance, marketplaces and compliance, mostly in TypeScript (Angular, Next.js, NestJS) with Flutter and Python where they fit. I founded [Joypinness Technologies](https://joypinness.com), and my research covers verifiable AI decisions, edge AI and blockchain access control.
 
-### 🔭 What I'm Building
+Open to remote and async engineering work: [devwithtony.com](https://devwithtony.com)
 
-- **[open-tailor](https://github.com/tony-eneh/open-tailor)** - Body-Measurement-as-a-Service platform for seamless online clothing orders
-- **[claimguard](https://github.com/tony-eneh/claimguard)** - Smart contract solutions built with Solidity
-- **[crypto-nft](https://github.com/tony-eneh/crypto-nft)** - Crypto and NFT application exploring Web3 technologies
-- **[saas-landing-page](https://github.com/tony-eneh/saas-landing-page)** - Modern SaaS landing page with TypeScript
+#### Shipped
 
-### 💻 Tech Stack
+| Product | What it is | Stack | Links |
+|---|---|---|---|
+| **Notely** | Notion-style notes with AI writing, Whisper voice notes, pgvector semantic search, Q&A that cites your own notes, and an offline-ready PWA | Next.js · Prisma · Postgres · Clerk · OpenAI | [live](https://notely.joypinness.com) · [code](https://github.com/tony-eneh/notely) |
+| **Steeze** | Bespoke fashion marketplace with escrow payments, designer portfolios and an admin dashboard. A 132K-line monorepo | Angular · Ionic · NestJS · Prisma | [live](https://steeze.joypinness.com) · [code](https://github.com/tony-eneh/steeze) |
+| **EdgeConsent** | Fine-grained data consent with attribute-based policies enforced on-chain. 5 contracts, under 190K gas per rule. ICBC 2026 demo paper | Next.js · Solidity · ABAC | [live](https://edgeconsent.vercel.app) · [code](https://github.com/tony-eneh/edgeconsent) |
+| **Choirs Hub** | Choir management: members and roles, practice rooms with recording review, and a shared music library | React Native (Expo) · web | [live](https://choirs-hub.joypinness.com) |
+| **FieldSnap** | Mobile workforce platform: job tracking, timestamped photo capture, push alerts, offline-first sync | Mobile + admin dashboard | [live](https://fieldsnap-admin.joypinness.com) |
+| **OgaPredict** | Sports prediction challenges with payments, subscriptions, admin audit trails and a Python prediction engine (I'm CTO) | Next.js · Postgres · FastAPI | [live](https://ogapredict.com) |
+| **Daintymindz Academy** | Training platform for researchers and interns: 4 tracks, 19 courses, live coding, verified certificates | Next.js · Supabase · Monaco | [live](https://academy.daintymindz.com) |
 
-**Frontend:**
-- React.js, Next.js, Angular
-- TypeScript, JavaScript (ES6+)
-- HTML5, CSS3, Redux
-- React Native (Mobile)
+Earlier: 2.5 years on Africhange's Angular platforms (cross-border payments, Africa to Canada and the UK), an Angular B2B insurance platform at Evolutics, and the Ecole school management system at Telixia. Full list at [devwithtony.com/work](https://devwithtony.com/work).
 
-**Backend & Tools:**
-- Node.js, Firebase
-- WordPress Development
-- RESTful APIs
+#### Research
 
-**Blockchain:**
-- Solidity
-- Smart Contracts
-- Web3 Technologies
+Networked Systems Lab, Kumoh NIT. Two peer-reviewed papers, with further manuscripts under review at IEEE Internet of Things Journal. Public code:
 
-**Animation & Graphics:**
-- GSAP, HTML5 Canvas
-- SVG Manipulation
+- [ceiling-anchored-coupled-risk](https://github.com/tony-eneh/ceiling-anchored-coupled-risk): benchmarks with exact accuracy ceilings for learned human and machine risk
+- [PACE](https://github.com/tony-eneh/blockchain_action_aware_abac_for_auto_insurance): blockchain-anchored, action-aware access control for multi-stakeholder evidence
+- [EdgeConsent](https://github.com/tony-eneh/edgeconsent): on-chain ABAC for data consent
 
-### 🌱 Current Focus
+#### Open source
 
-- Exploring advanced blockchain and smart contract development
-- Building scalable SaaS applications
-- Enhancing user experiences with modern web technologies
+- [nkowaokwu/igbo-api-admin](https://github.com/nkowaokwu/igbo-api-admin): merged PRs to the data-entry platform behind the Igbo API (Joi validation migration, CI fix for fork PRs)
+- [nkowaokwu/ilu-igbo](https://github.com/nkowaokwu/ilu-igbo): built the Igbo proverbs app and handed it to the Nkowaokwu org
+- [vercel-deploy-nogit](https://github.com/tony-eneh/vercel-deploy-nogit): run `vercel deploy` without attaching git metadata
 
-### 🎯 Featured Projects
+#### Stack
 
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| [open-tailor](https://github.com/tony-eneh/open-tailor) | Public body measurement platform | JavaScript, API Design |
-| [crypto-nft](https://github.com/tony-eneh/crypto-nft) | Crypto and NFT marketplace | TypeScript, Web3 |
-| [claimguard](https://github.com/tony-eneh/claimguard) | Blockchain security solution | Solidity, Smart Contracts |
-| [notion](https://github.com/tony-eneh/notion) | SVG shape drawing tool | JavaScript, Canvas |
-| [keyfinder](https://github.com/tony-eneh/keyfinder) | Music key finder for solfa writers | HTML, JavaScript |
+**Frontend** Angular, RxJS, React, Next.js, Tailwind · **Mobile** Flutter, Ionic, React Native · **Backend** NestJS, Node.js, FastAPI · **Data** Postgres, Prisma, pgvector, Redis, MongoDB · **AI** OpenAI, Vercel AI SDK, local LLMs (Ollama), PyTorch · **Web3** Solidity, Hardhat, viem · **Infra** Docker, AWS, Vercel, GitHub Actions
 
-### 📊 GitHub Stats
-
-![Tony's GitHub stats](https://github-readme-stats.vercel.app/api?username=tony-eneh&show_icons=true&theme=dark)
-
-### 🎨 Beyond Code
-
-When I'm not coding, I enjoy exploring creative solutions through music and technology. My [keyfinder](https://github.com/tony-eneh/keyfinder) project reflects my passion for combining technical skills with musical knowledge.
-
-### 📫 Let's Connect
-
-- 💼 Check out my repositories to see what I'm working on
-- 🌟 Star projects you find interesting
-- 🤝 Open to collaborations on innovative projects
-
----
-
-*"Building the future, one commit at a time"* 🚀
+[devwithtony.com](https://devwithtony.com) · [LinkedIn](https://www.linkedin.com/in/tony-eneh/) · [X](https://x.com/nwa_eneh)
