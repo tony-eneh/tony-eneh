@@ -32,7 +32,7 @@ Networked Systems Lab, Kumoh NIT. Two peer-reviewed papers, with further manuscr
 
 - [nkowaokwu/igbo-api-admin](https://github.com/nkowaokwu/igbo-api-admin): merged PRs to the data-entry platform behind the Igbo API (Joi validation migration, CI fix for fork PRs)
 - [nkowaokwu/ilu-igbo](https://github.com/nkowaokwu/ilu-igbo): built the Igbo proverbs app and handed it to the Nkowaokwu org
-- [vercel-deploy-nogit](https://github.com/tony-eneh/vercel-deploy-nogit): run `vercel deploy` without attaching git metadata
+- [vercel-deploy-nogit](https://github.com/tony-eneh/vercel-deploy-nogit): keep a repo private and still deploy it on the free Vercel plan (npm package)
 
 #### Stack
 
